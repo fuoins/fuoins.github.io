@@ -1,6 +1,6 @@
 {
-  "versionCode": 518,
-  "versionName": "5.0.18",
-  "note": "解决部分已知问题",
+  "versionCode": 531,
+  "versionName": "5.0.31",
+  "note": "签到有礼每月任务适配(检测浏览，需要去真页再直发)，优化豆苗，优化足球，适配灵犀猜口令，优化鹅蛋",
   "url": "https://github.com/fuoins/cmcc-hook/releases"
 }
