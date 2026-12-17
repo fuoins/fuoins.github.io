@@ -1,6 +1,6 @@
 {
-  "versionCode": 531,
-  "versionName": "5.0.31",
-  "note": "签到有礼每月任务适配(检测浏览，需要去真页再直发)，优化豆苗，优化足球，适配灵犀猜口令，优化鹅蛋",
-  "url": "https://github.com/fuoins/cmcc-hook/releases"
+  "versionCode": 644,
+  "versionName": "5.2.24-open",
+  "note": "福利页卡片瘦身去重、状态完整显示；年终狂欢季(辽宁)默认关闭；新增常见问题弹窗(含前台小窗配图)；QQ群需root+LSPosed双激活；模块状态root独立成行；公开版已剔除抢兑功能",
+  "url": "https://github.com/fuoins/cmcc-hook/releases/latest"
 }
