@@ -1,6 +1,6 @@
 {
   "versionCode": 645,
   "versionName": "5.2.25-open",
-  "note": "更新检查源统一到自有域名 zy520.de5.net（CF 绑定 github.io 仓库，随仓库部署自动同步）；福利页卡片瘦身去重、状态完整显示；年终狂欢季(辽宁)默认关闭；新增常见问题弹窗(含前台小窗配图)；QQ群需 root+LSPosed 双激活；模块状态 root 独立成行；公开版已剔除抢兑功能。",
+  "note": "优化项目,更新api",
   "url": "https://github.com/fuoins/cmcc-hook/releases/latest"
 }
